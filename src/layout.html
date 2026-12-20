@@ -1,0 +1,11 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:"><title>变频器手册 · 检索工作台</title><style>/*CSS*/</style>
+<body><div class="sky"><canvas id="flow" aria-hidden="true"></canvas></div>
+<header><button class="brand" onclick="home()" title="回到手册检索首页"><svg width="39" height="36" viewBox="0 0 39 36" fill="none" stroke="currentColor" stroke-width="3.8" stroke-linecap="round"><path d="M3 21Q9 6 15 18T28 15M9 26Q14 15 20 24T36 12"/></svg>变频器手册</button>
+<nav><button onclick="home()">手册检索</button><button onclick="cases()">问答案例</button><button onclick="favorites()">我的收藏</button></nav>
+<div class="tools"><button id="motion" onclick="motion()" title="暂停或继续背景波形"></button><button id="theme" onclick="theme()" title="切换深色或浅色外观"></button></div></header>
+<main id="main"></main>
+<dialog id="sheet" aria-label="查看手册"><div id="reader"></div></dialog>
+<dialog id="image" aria-label="查看原页"><button class="action" onclick="this.parentNode.close()">关闭大图 ×</button><img id="full" alt="手册原页" onclick="this.classList.toggle('big')"></dialog>
+<div id="toast" role="status"></div>
+<script>const db=/*DB*/;
+/*APP*/</script></body></html>

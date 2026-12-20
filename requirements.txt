@@ -1,0 +1,7 @@
+jieba==0.42.1
+numpy>=1.26
+torch>=2.2
+transformers>=4.40,<5
+safetensors
+sentencepiece
+PyMuPDF>=1.24
